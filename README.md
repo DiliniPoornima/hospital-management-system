@@ -40,4 +40,19 @@ Use fictional patient records when testing or demonstrating the project.
 ## Screenshots
 
 ### Login
-![Login](screenshots/login.png)
+![Login](screenshots/Login.png)
+
+### Login Success
+![LoginSuccess](screenshots/LoginSuccess.png)
+
+### Doctors Screen
+![DoctorsScreen](screenshots/Doctor.png)
+
+### Patients Screen
+![PatientsScreen](screenshots/patient.png)
+
+### Diagnosis Screen
+![DiagnosisScreen](screenshots/diagnosis.png)
+
+### Medicine Screen
+![MedicineScreen](screenshots/medicine.png)
