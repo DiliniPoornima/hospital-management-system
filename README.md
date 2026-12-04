@@ -36,3 +36,8 @@ The record management screens support adding, updating, deleting, and searching 
 5. Press **F5** to build and run the application.
 
 Use fictional patient records when testing or demonstrating the project.
+
+## Screenshots
+
+### Login
+![Login](screenshots/login.png)
